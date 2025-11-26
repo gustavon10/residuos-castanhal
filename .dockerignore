@@ -1,0 +1,6 @@
+__residuos-castanhal/residuos-castanhal/.dockerignore__
+
+__pycache__  
+*.pyc  
+*.pyo  
+.git  
